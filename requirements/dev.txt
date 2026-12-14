@@ -73,9 +73,9 @@ django-datadog-logger==0.9.2 \
     --hash=sha256:07ac5a339f922ac6f9ab4b91c99a3ebc943f0703efe7d1c1c278d25117522d1f \
     --hash=sha256:398962a15ad49715979508d7a4b222b9c2c8999c16f7f119e81dce9015b58caa
     # via -r requirements/test.txt
-django-debug-toolbar==8.0.0 \
-    --hash=sha256:329dfd6e1c26d9b4501a5cc69294c8bb734206ccb1bd36e96afc4d14128b630a \
-    --hash=sha256:cae32d3e441e608f39f3f1ca6b3f028c38d5d04d74c98d8ab96d46022dee3163
+django-debug-toolbar==9.0.0 \
+    --hash=sha256:d9a4cef937196542421425470d5b2c27227c0639f3820ce8e8823ce6884a3a40 \
+    --hash=sha256:dd4c46764442f2f0f6df4cc82bd115c49f7c7b5fedbd3173d5cb65f5af34b0b7
     # via -r requirements/dev.in
 django-libsass==0.9 \
     --hash=sha256:5234d29100889cac79e36a0f44207ec6d275adfd2da1acb6a94b55c89fe2bd97 \
